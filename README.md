@@ -5,7 +5,7 @@ I'm a systems programmer, mostly writing Rust. I like to build things which solv
 ### What I'm working on
 
 - **[Rayon](https://rayon.design)**: the AI agent and MCP server, written in Rust. Before that, the rich text editor of the product.
-- **[stemdark.ro](https://stemdark.ro)**: an agentic search assistant for Romanian legislation, which returns direct source citations. I built it because I needed it myself. It's being used by one user other than me in real work.
+- **[Adeveri.com](https://adeveri.com)**: an MCP which searches through structured Romanian legislation.
 - **[cinciar.ro](https://cinciar.ro)**: a tiny little side project which implements a Wordle but in Romanian, with diacritics. I play it daily. You can even let your agents play it as it has [WebMCP](https://cinciar.ro/mcp) support.
 
 ### What I'm interested in
